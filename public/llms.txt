@@ -1,0 +1,13 @@
+# Joel Sandén
+
+> Personal site and CV of Joel Sandén, a frontend developer and technology advisor from Falkenberg, Sweden. Headless applications, TypeScript, CI/CD and accessibility; earlier a product owner, design lab lead and digital strategist at Region Halland, a creative director, and a speaker on digital transformation.
+
+The CV page is rendered in the browser; its full text is in [content.json](https://www.joelsanden.se/content.json).
+
+## Links
+
+- [CV](https://www.joelsanden.se/)
+- [Distanser](https://www.joelsanden.se/ruler/): a free, open-source screen ruler for macOS
+- [Road](https://road.joelsanden.se/): a free, minimal tower defense game in the browser
+- [GitHub](https://github.com/simpel)
+- [LinkedIn](https://www.linkedin.com/in/joelsanden/)
