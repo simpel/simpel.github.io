@@ -46,7 +46,8 @@ p { margin: 0; }
 .life { color: var(--ink); }
 .life .meta { margin-left: 8px; }
 
-.links { margin: 0; padding-left: 1.2em; font-size: 14px; line-height: 2; }
+.links { margin: 0; padding-left: 1.2em; font-size: 1.15rem; line-height: 1.5; }
+.links li { margin-bottom: 12px; }
 .links li::marker { color: var(--dim); }
 
 /* links: a short bar under them that grows on hover */
